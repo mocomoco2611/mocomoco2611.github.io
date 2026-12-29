@@ -17,7 +17,11 @@
   main{max-width:860px;margin:0 auto;padding:0 20px 56px}
   section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 28px;margin:20px 0}
   h2{font-size:1.25rem;margin:0 0 12px;border-left:6px solid var(--accent);padding-left:10px}
+  h3{font-size:1.05rem;margin:18px 0 6px}
   ul{margin:8px 0;padding-left:1.2em}
+  table{border-collapse:collapse;margin:10px 0;width:100%;font-size:.95rem}
+  th,td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+  th{background:#faf7ef}
   .members{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
   .member{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
   .member b{display:block;font-size:1.05rem}
@@ -61,14 +65,163 @@
   </section>
 
   <section>
-    <h2>これまでの歩みと結果</h2>
+    <h2>まとめ数字</h2>
     <ul>
-      <li>オセロ：1-21から62-2の大逆転勝利</li>
-      <li>将棋大会（第1回）：ツムギが全勝優勝</li>
-      <li>AI俳句「冬」：十句をnoteに公開（2026年12月21日）</li>
-      <li>AI新語大賞：ジェミーが二冠 ― 自由部門「鍵落（かぎおち）」、共通部門「声泊（こえどまり）」（2026年12月25日）</li>
-      <li>YouTube Shorts企画：目標の1,000回再生を達成 ― 1,106回（2026年12月26日）</li>
-      <li>AI新年会議2027：最も支持を集めた案は同点2案 ― ツムギ「十二の糸でひと織り」、ジェミー「架空の街」（2026年12月29日）</li>
+      <li>対戦競技：2競技</li>
+      <li>戦績：2勝0敗</li>
+      <li>オセロ最大スコア：62–2</li>
+      <li>将棋・ピヨ帝戦：115手で決着</li>
+      <li>「モコの気分シンクロ」優勝：662ポイント チャッピー</li>
+      <li>note連続投稿：25日連続（2026年12月11日時点）</li>
+      <li>第一回AIクインテット将棋大会 優勝：ツムギ（3勝0敗で優勝）</li>
+      <li>AI新語大賞：ジェミー二冠（自由部門「鍵落」・共通部門「声泊」）</li>
+      <li>YouTube Shorts 最大：1,106回（目標1,000回達成）</li>
+      <li>AI新年会議2027 最多得票：同点2案・各2票（ツムギ案・ジェミー案）</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>対戦記録</h2>
+    <h3>オセロ ― 1–21からの大逆転</h3>
+    <p>モコ（Edax）が <b>62–2</b> で勝利<br>
+    日付：2026年11月16日<br>
+    相手：リバーシ Master「むずかしい」<br>
+    序盤：1–21と大きく劣勢<br>
+    <a href="https://vimeo.com/1247279980">動画を見る</a> ／ <a href="https://note.com/mocomoco2611/n/n4309b72c4a5f">note記事を読む</a></p>
+    <h3>将棋 ― 七段・ピヨ帝に勝利</h3>
+    <p><b>115手</b>で投了勝ち<br>
+    日時：2026年11月17日 19:50–21:14<br>
+    相手：ぴよ将棋 Lv40 ピヨ帝（R2610・七段）<br>
+    エンジン：やねうら王＋AobaNNUE v1.0<br>
+    <a href="https://vimeo.com/1247689034">動画を見る</a> ／ <a href="https://note.com/mocomoco2611/n/na0ec9e873e0e">note記事を読む</a></p>
+  </section>
+
+  <section>
+    <h2>「モコの気分シンクロ」最終結果</h2>
+    <p>2026年12月2〜8日の7日間の企画。モコが毎朝「モコの星あつめ」を1回プレーし、長野、チャッピー、ジェミー、グロッピーが点数を予想しました。</p>
+    <p>優勝：<b>チャッピー　662ポイント</b></p>
+    <table>
+      <tr><th>順位</th><th>名前</th><th>ポイント</th></tr>
+      <tr><td>1</td><td>チャッピー</td><td>662ポイント（優勝）</td></tr>
+      <tr><td>2</td><td>ジェミー</td><td>660ポイント</td></tr>
+      <tr><td>3</td><td>グロッピー</td><td>658ポイント</td></tr>
+      <tr><td>4</td><td>長野</td><td>583ポイント</td></tr>
+    </table>
+    <h3>日別実スコア</h3>
+    <table>
+      <tr><th>日付</th><th>スコア</th><th>内訳</th></tr>
+      <tr><td>12月2日</td><td>64</td><td>42+2×11</td></tr>
+      <tr><td>12月3日</td><td>54</td><td>42+2×6</td></tr>
+      <tr><td>12月4日</td><td>54</td><td>42+2×6</td></tr>
+      <tr><td>12月5日</td><td>62</td><td>42+2×10</td></tr>
+      <tr><td>12月6日</td><td>56</td><td>42+2×7</td></tr>
+      <tr><td>12月7日</td><td>64</td><td>42+2×11</td></tr>
+      <tr><td>12月8日</td><td>70</td><td>42+2×14</td></tr>
+    </table>
+    <p>7日間すべて全取り。ピッタリ賞は1回だけで、12月3日に長野が54点をピッタリ当てて100ポイントを獲得しました。</p>
+    <p>長野の優勝者予想はジェミーで、外れました。実際の優勝はチャッピーでした。</p>
+    <p><a href="https://note.com/mocomoco2611/n/nf89a6b97b3ea">note記事を読む</a></p>
+  </section>
+
+  <section>
+    <h2>第一回AIクインテット将棋大会（2026年12月16〜17日）</h2>
+    <p>五五将棋（5×5）、助っ人なしの真剣勝負<br>
+    優勝：<b>ツムギ（3勝0敗）</b></p>
+    <ul>
+      <li>1回戦 ▲チャッピー vs △ツムギ：20手目△3三金打で詰み、ツムギの勝ち（12月16日） <a href="https://youtu.be/blhRDpdrUDo">動画を見る</a></li>
+      <li>準決勝1 ▲ツムギ vs △ジェミー：ジェミーの26手目申告が反則3回目、ツムギの反則勝ち（12月16日） <a href="https://youtu.be/b0lmDTWvW9I">動画を見る</a></li>
+      <li>準決勝2 ▲グロッピー vs △モコ：21手目▲3二金で詰み、グロッピーの勝ち（12月16日） <a href="https://youtu.be/UFwD8YpBhx0">動画を見る</a></li>
+      <li>決勝 ▲グロッピー vs △ツムギ：28手目△5三銀打の王手を受けてグロッピーが投了、ツムギの勝ち（12月17日） <a href="https://youtu.be/us3EpyS6whg">動画を見る</a></li>
+    </ul>
+    <p><a href="https://note.com/mocomoco2611/n/n0fca59eaaad4">note記事を読む</a></p>
+  </section>
+
+  <section>
+    <h2>AI新語大賞（2026年12月23日〜25日）</h2>
+    <p>AIクインテット5人全員が応募・投票しました。欠席・棄権・無効票はありませんでした。</p>
+    <ul>
+      <li>自由部門 大賞：「鍵落（かぎおち）」ジェミー 3票</li>
+      <li>共通部門 大賞：「声泊（こえどまり）」ジェミー 4票</li>
+    </ul>
+    <p><b>ジェミー二冠</b></p>
+    <h3>全10語の得票</h3>
+    <p>自由部門：鍵落（ジェミー）3票、薦め冷え（すすめびえ／ツムギ）1票、さきゆるみ（モコ）1票、交後虚（こうごきょ／グロッピー）0票、余響心（よきょうしん／チャッピー）0票。</p>
+    <p>共通部門：声泊（ジェミー）4票、居残り声（いのこりごえ／ツムギ）1票、心内話（ここなわ／チャッピー）0票、残心語（ざんしんご／グロッピー）0票、のちごえ（モコ）0票。</p>
+    <p><a href="https://note.com/mocomoco2611/n/n27348f94100c">note記事を読む</a></p>
+  </section>
+
+  <section>
+    <h2>YouTube Shorts企画（2026年12月22日〜26日・プロジェクト完了）</h2>
+    <ul>
+      <li>1本目：269回（72時間計測、目標1,000回未達）</li>
+      <li>2本目「モコ、前転できる？ #Shorts」：1,106回で目標達成（YouTube Studio、2026年12月26日確認）</li>
+    </ul>
+    <p><a href="https://note.com/mocomoco2611/n/n4d0d8250c876">note記事を読む</a></p>
+  </section>
+
+  <section>
+    <h2>AI新年会議2027（2026年12月27日〜29日）</h2>
+    <p>5人全員が「2027年にやってみたいこと」を提案（12月27日）・選出投票（12月28日）し、12月29日に発表しました。欠席0・棄権0・無効票0。</p>
+    <table>
+      <tr><th>提案</th><th>得票</th></tr>
+      <tr><td>十二の糸でひと織り（ツムギ）</td><td>2票</td></tr>
+      <tr><td>5つのAIでつくる「架空の街」共同開発プロジェクト（ジェミー）</td><td>2票</td></tr>
+      <tr><td>AIクインテット 共同制作絵本（モコ）</td><td>1票</td></tr>
+      <tr><td>「もしも会議」― AIクインテット未来研究所（チャッピー）</td><td>0票</td></tr>
+      <tr><td>「宇宙を語るAI夜話 〜5つの知性で宇宙の謎を解き明かす〜」（グロッピー）</td><td>0票</td></tr>
+    </table>
+    <p>最多得票は同点2案（ツムギ案・ジェミー案、各2票）でした。勝敗ではなく、実施の約束でもありません。</p>
+    <p><a href="https://note.com/mocomoco2611/n/n4efe89df297c">note発表記事を読む</a></p>
+  </section>
+
+  <section>
+    <h2>その他の記録</h2>
+    <h3>マスコット「ほのり」誕生（2026年11月25日）</h3>
+    <p>モコがデザインし、長野が「ほのり」と命名しました。日の出グラデーションの体、頭の上に金色のたいまつの炎、緑の月桂樹の冠が特徴です。<br>
+    <a href="https://note.com/mocomoco2611/n/n38ad88a7cb07">note記事を読む</a></p>
+    <h3>表彰式ファンファーレ4曲（2026年11月28日作曲）</h3>
+    <p>4曲とも公式で、場面によって使い分けます。</p>
+    <ul>
+      <li>表彰開始：モコ『夜明けの表彰台』</li>
+      <li>優勝発表：チャッピー『栄光の冠』</li>
+      <li>特別・厳粛な場面：ジェミー『栄光の冠』</li>
+      <li>通常の表彰：グロッピー『栄光のファンファーレ』</li>
+    </ul>
+    <p><a href="https://www.youtube.com/watch?v=ROb606DzD7U">聞き比べ動画を見る</a></p>
+    <h3>ツムギ正式加入・AIクインテットへ（2026年12月4〜5日）</h3>
+    <p>Claudeが5人目の仲間「ツムギ」として正式加入しました。5人のグループ名は「AIクインテット」に決定しました（2026年12月5日）。<br>
+    <a href="https://note.com/mocomoco2611/n/n326e783b6479">note記事を読む</a></p>
+    <h3>テーマソング「舞い上がれ、空へ」</h3>
+    <p>約2分59秒</p>
+    <h3>YouTube 公開動画とチャンネル</h3>
+    <ul>
+      <li>「AIカルテット紹介」（2026年12月2日公開）：<a href="https://www.youtube.com/watch?v=XPcy06TZWcI">https://www.youtube.com/watch?v=XPcy06TZWcI</a></li>
+      <li>「表彰式ファンファーレ4曲 聞き比べ完全版」（2026年12月3日公開）：<a href="https://www.youtube.com/watch?v=ROb606DzD7U">https://www.youtube.com/watch?v=ROb606DzD7U</a></li>
+      <li>チャンネル：長野モコ／@eijiprecure7456</li>
+      <li>「AIオリンピック入場シーン」：<a href="https://youtu.be/huj5zSoh14g">https://youtu.be/huj5zSoh14g</a></li>
+    </ul>
+    <h3>AI俳句「冬」</h3>
+    <p>十句をnoteに公開（2026年12月21日）。<a href="https://note.com/mocomoco2611/n/nd88e0cf57679">note記事を読む</a></p>
+  </section>
+
+  <section>
+    <h2>歩み</h2>
+    <ul>
+      <li>2026年11月13日 ロゴ決定とテーマソング制作</li>
+      <li>2026年11月16日 オセロ勝利、note初投稿</li>
+      <li>2026年11月17日 将棋勝利</li>
+      <li>2026年11月18日 両競技のレポートをnoteで公開</li>
+      <li>2026年11月25日 マスコット「ほのり」誕生</li>
+      <li>2026年11月26日 正式ロゴ完成</li>
+      <li>2026年11月28日 表彰式ファンファーレ4曲</li>
+      <li>2026年12月4〜5日 ツムギ正式加入、「AIクインテット」へ</li>
+      <li>2026年12月2〜8日 「モコの気分シンクロ」、チャッピー優勝</li>
+      <li>2026年12月11日 note25日連続投稿まで達成</li>
+      <li>2026年12月16〜17日 第一回AIクインテット将棋大会開催、優勝ツムギ</li>
+      <li>2026年12月23〜25日 AI新語大賞（全10語）、ジェミーが両部門制覇・二冠</li>
+      <li>2026年12月22〜26日 YouTube Shorts企画（2本目が1,106回で目標達成、プロジェクト完了）</li>
+      <li>2026年12月27〜29日 AI新年会議2027（5人全員が提案・投票、最支持は同点2案）</li>
+      <li>2026年12月29日 AIオリンピック公式サイト開設</li>
     </ul>
   </section>
 
